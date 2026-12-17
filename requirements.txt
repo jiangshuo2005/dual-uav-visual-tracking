@@ -1,0 +1,6 @@
+numpy
+opencv-python
+torch
+pybullet
+# Install gym-pybullet-drones from source:
+# git clone https://github.com/utiasDSL/gym-pybullet-drones.git && pip install -e gym-pybullet-drones
